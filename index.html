@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Satya ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="dark-overlay"></div>
+    <h1 class="typing"></h1>
+</section>
+
+<!-- COUPLE MEMORIES -->
+<section class="memory couple1"><div class="fade"></div></section>
+<section class="memory couple2"><div class="fade"></div></section>
+<section class="memory couple3"><div class="fade"></div></section>
+
+<!-- SOLO MEMORIES -->
+<section class="memory solo1"><div class="fade"></div></section>
+<section class="memory solo2"><div class="fade"></div></section>
+<section class="memory solo3"><div class="fade"></div></section>
+<section class="memory solo4"><div class="fade"></div></section>
+<section class="memory solo5"><div class="fade"></div></section>
+<section class="memory solo6"><div class="fade"></div></section>
+<section class="memory solo7"><div class="fade"></div></section>
+
+<!-- ENVELOPE -->
+<section class="surprise-section">
+    <div class="envelope-wrapper" onclick="openEnvelope()">
+        <div class="envelope">
+            <div class="flap"></div>
+            <div class="body"></div>
+            <div class="message">Tap to Open 💌</div>
+        </div>
+    </div>
+</section>
+
+<!-- VIDEO POPUP -->
+<div class="video-modal" id="videoModal">
+    <div class="video-container">
+        <span class="close" onclick="closeVideo()">×</span>
+        <video id="birthdayVideo" controls>
+            <source src="assets/surprise-video.mp4" type="video/mp4">
+        </video>
+    </div>
+</div>
+
+<!-- LOVE LETTER -->
+<div class="love-letter" id="loveLetter">
+    <h2>I Love You ❤️</h2>
+    <p>
+        Happy Birthday Satya kanna.<br><br>
+        I am truly thankful to fate for making us meet.
+        You are my calm, my strength, my happiness.
+    </p>
+</div>
+
+<canvas id="confetti"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
